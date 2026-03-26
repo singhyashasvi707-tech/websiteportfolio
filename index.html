@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+          <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+
+<body>
+    <div class="header">
+        <div class="menu">
+            <ul>
+                <li>
+                    <a href="home.html">home</a>
+                </li>
+                <li><a href="about.html">about</a></li>
+                <li><a href="portfolio.html">portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+        </div>
+    </div>
+
+    <div class="main">
+        <div class="child">
+            <div class="intro">
+                <h1>hello i'm <br><span> yashasvi</span> </h1>
+                <h1 id="text"></h1>
+                <!-- <h2>creative graphic designer,web developer,visual artist</h2> -->
+                <p>"Yashasvi — a sanskrit word that signifies success and victory, reflects the path i am destined to
+                    achieve it through design and creativity." <br> <br>
+                    I am a creative designer and web developer with a background in Visual Arts. Along with graphic
+                    design and illustration, I work with HTML and CSS to create cleanand visually appealing web layouts.
+                    I am also continuously learning new programming languages and design skills to grow and improve my
+                    work.
+                    Interests: Visual storytelling, Creative exploration.</p>
+
+                <div class="btnmain">
+                    <div class="button">
+
+
+                        <a href="portfolio.html">view my work</a>
+
+
+                    </div>
+                    <div class="button">
+                        <a href="contact.html">get in touch</a>
+                    </div>
+                </div>
+            </div>
+            <div class="photo">
+                <img src="./12.png" alt="">
+            </div>
+        </div>
+    </div>
+
+
+        <div class="codes">
+        <div class="codeid" >
+           <p> <span><i class="fa-regular fa-lightbulb"></i></span> idea </p>
+        </div>
+       
+      <div class="codedes">
+           <p> <span><i class="fa-solid fa-palette"></i></span> design </p>
+        </div>
+
+        <div class="code">
+           <p> <span><i class="fa-solid fa-code"></i></span> code </p>
+        </div>
+        </div>
+
+        <footer class="footer">
+  <div class="footer-container">
+    
+    <div>
+      <h2 class="footer-heading">Yashasvi</h2>
+      <p>Creative designer & visual storyteller.</p>
+    </div>
+
+    <div>
+      <h3 class="footer-heading">Links</h3>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="mail">
+      <h3 class="footer-heading">Contact</h3>
+     <a href="mailto:yashasvisingh886@gmail.com"><p>Email: yashasvisingh886@gmail.com</p></a>
+      <p>Jaipur, Rajasthan</p>
+    </div>
+
+  </div class="footer-end">
+
+  <p class="copyright">© 2026 Yashasvi | All Rights Reserved</p>
+</footer>
+</div>
+
+
+
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+</body>
+
+</html>
+
+<script>
+
+
+    let text="creative graphic designer,web developer,visual artist"
+
+    let i=0;
+
+    function typeeffext()
+    {
+        if(i<text.length)
+    {
+        document.getElementById("text").innerHTML +=text.charAt(i);
+        i++;
+
+        setTimeout(typeeffext,100)
+    }
+    }
+
+    typeeffext();
+
+
+
+
+</script>
